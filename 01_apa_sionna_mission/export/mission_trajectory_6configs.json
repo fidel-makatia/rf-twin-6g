@@ -1,0 +1,2132 @@
+[
+  {
+    "step": 0,
+    "time_s": 0.0,
+    "uav_pos_m": [
+      12.0,
+      4.8,
+      18.0
+    ],
+    "robot_pos_m": [
+      2.0,
+      0.5,
+      1.1
+    ],
+    "slant_range_m": 20.102,
+    "channel_gain_db": -62.051,
+    "rx_thermal_snr_db": 34.5,
+    "pa_temp_c": 28.0,
+    "compression_drive_db": 0.0,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.116,
+      "aclr_worst_dbc": -35.838,
+      "pa_nmse_db": -315.738,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 5.887,
+      "aclr_worst_dbc": -30.968,
+      "pa_nmse_db": -20.31,
+      "raw_ber": 0.014988,
+      "bler": 0.16667,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.279,
+      "aclr_worst_dbc": -33.33,
+      "pa_nmse_db": -31.029,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.403,
+      "aclr_worst_dbc": -32.478,
+      "pa_nmse_db": -30.22,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.295,
+      "aclr_worst_dbc": -34.003,
+      "pa_nmse_db": -34.763,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.293,
+      "aclr_worst_dbc": -34.0,
+      "pa_nmse_db": -34.757,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 1,
+    "time_s": 2.07,
+    "uav_pos_m": [
+      12.759,
+      4.789,
+      18.13
+    ],
+    "robot_pos_m": [
+      3.448,
+      0.973,
+      1.1
+    ],
+    "slant_range_m": 19.78,
+    "channel_gain_db": -62.475,
+    "rx_thermal_snr_db": 34.351,
+    "pa_temp_c": 29.5,
+    "compression_drive_db": 0.006,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.229,
+      "aclr_worst_dbc": -32.933,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.094,
+      "aclr_worst_dbc": -29.088,
+      "pa_nmse_db": -20.032,
+      "raw_ber": 0.016782,
+      "bler": 0.13889,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.419,
+      "aclr_worst_dbc": -30.295,
+      "pa_nmse_db": -29.677,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.504,
+      "aclr_worst_dbc": -29.365,
+      "pa_nmse_db": -28.521,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.448,
+      "aclr_worst_dbc": -31.344,
+      "pa_nmse_db": -33.157,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.446,
+      "aclr_worst_dbc": -31.343,
+      "pa_nmse_db": -33.155,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 2,
+    "time_s": 4.14,
+    "uav_pos_m": [
+      13.517,
+      4.758,
+      18.258
+    ],
+    "robot_pos_m": [
+      4.897,
+      1.424,
+      1.1
+    ],
+    "slant_range_m": 19.489,
+    "channel_gain_db": -62.973,
+    "rx_thermal_snr_db": 34.177,
+    "pa_temp_c": 31.0,
+    "compression_drive_db": 0.013,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.27,
+      "aclr_worst_dbc": -32.16,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.09,
+      "aclr_worst_dbc": -28.681,
+      "pa_nmse_db": -20.263,
+      "raw_ber": 0.016898,
+      "bler": 0.27778,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.473,
+      "aclr_worst_dbc": -30.127,
+      "pa_nmse_db": -29.899,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.563,
+      "aclr_worst_dbc": -29.457,
+      "pa_nmse_db": -29.275,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.514,
+      "aclr_worst_dbc": -30.79,
+      "pa_nmse_db": -33.208,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.513,
+      "aclr_worst_dbc": -30.79,
+      "pa_nmse_db": -33.204,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 3,
+    "time_s": 6.21,
+    "uav_pos_m": [
+      14.276,
+      4.706,
+      18.383
+    ],
+    "robot_pos_m": [
+      6.345,
+      1.831,
+      1.1
+    ],
+    "slant_range_m": 19.232,
+    "channel_gain_db": -62.958,
+    "rx_thermal_snr_db": 34.183,
+    "pa_temp_c": 32.5,
+    "compression_drive_db": 0.019,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.23,
+      "aclr_worst_dbc": -36.192,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 5.925,
+      "aclr_worst_dbc": -31.427,
+      "pa_nmse_db": -20.289,
+      "raw_ber": 0.01441,
+      "bler": 0.16667,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.389,
+      "aclr_worst_dbc": -33.767,
+      "pa_nmse_db": -31.115,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.494,
+      "aclr_worst_dbc": -32.696,
+      "pa_nmse_db": -30.185,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.433,
+      "aclr_worst_dbc": -34.629,
+      "pa_nmse_db": -34.785,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.432,
+      "aclr_worst_dbc": -34.627,
+      "pa_nmse_db": -34.781,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 4,
+    "time_s": 8.28,
+    "uav_pos_m": [
+      15.034,
+      4.634,
+      18.504
+    ],
+    "robot_pos_m": [
+      7.793,
+      2.177,
+      1.1
+    ],
+    "slant_range_m": 19.01,
+    "channel_gain_db": -63.651,
+    "rx_thermal_snr_db": 33.94,
+    "pa_temp_c": 34.0,
+    "compression_drive_db": 0.025,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.259,
+      "aclr_worst_dbc": -35.802,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 5.939,
+      "aclr_worst_dbc": -31.208,
+      "pa_nmse_db": -20.421,
+      "raw_ber": 0.015509,
+      "bler": 0.25,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.399,
+      "aclr_worst_dbc": -33.444,
+      "pa_nmse_db": -31.596,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.542,
+      "aclr_worst_dbc": -32.879,
+      "pa_nmse_db": -30.919,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.417,
+      "aclr_worst_dbc": -34.056,
+      "pa_nmse_db": -35.268,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.415,
+      "aclr_worst_dbc": -34.056,
+      "pa_nmse_db": -35.265,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 5,
+    "time_s": 10.34,
+    "uav_pos_m": [
+      15.793,
+      4.542,
+      18.619
+    ],
+    "robot_pos_m": [
+      9.241,
+      2.444,
+      1.1
+    ],
+    "slant_range_m": 18.821,
+    "channel_gain_db": -64.201,
+    "rx_thermal_snr_db": 33.748,
+    "pa_temp_c": 35.5,
+    "compression_drive_db": 0.031,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.451,
+      "aclr_worst_dbc": -34.22,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.216,
+      "aclr_worst_dbc": -30.446,
+      "pa_nmse_db": -20.271,
+      "raw_ber": 0.01794,
+      "bler": 0.25,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.596,
+      "aclr_worst_dbc": -33.802,
+      "pa_nmse_db": -31.501,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.719,
+      "aclr_worst_dbc": -32.422,
+      "pa_nmse_db": -30.458,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.614,
+      "aclr_worst_dbc": -34.142,
+      "pa_nmse_db": -35.031,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.613,
+      "aclr_worst_dbc": -34.14,
+      "pa_nmse_db": -35.028,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 6,
+    "time_s": 12.41,
+    "uav_pos_m": [
+      16.552,
+      4.433,
+      18.726
+    ],
+    "robot_pos_m": [
+      10.69,
+      2.62,
+      1.1
+    ],
+    "slant_range_m": 18.664,
+    "channel_gain_db": -65.061,
+    "rx_thermal_snr_db": 33.446,
+    "pa_temp_c": 37.0,
+    "compression_drive_db": 0.038,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.507,
+      "aclr_worst_dbc": -34.209,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.01,
+      "aclr_worst_dbc": -29.908,
+      "pa_nmse_db": -20.308,
+      "raw_ber": 0.015799,
+      "bler": 0.33333,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.65,
+      "aclr_worst_dbc": -31.453,
+      "pa_nmse_db": -30.444,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.76,
+      "aclr_worst_dbc": -30.976,
+      "pa_nmse_db": -29.893,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.669,
+      "aclr_worst_dbc": -32.218,
+      "pa_nmse_db": -34.013,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.668,
+      "aclr_worst_dbc": -32.216,
+      "pa_nmse_db": -34.01,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 7,
+    "time_s": 14.48,
+    "uav_pos_m": [
+      17.31,
+      4.307,
+      18.825
+    ],
+    "robot_pos_m": [
+      12.138,
+      2.697,
+      1.1
+    ],
+    "slant_range_m": 18.535,
+    "channel_gain_db": -66.006,
+    "rx_thermal_snr_db": 33.116,
+    "pa_temp_c": 38.5,
+    "compression_drive_db": 0.044,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.649,
+      "aclr_worst_dbc": -32.445,
+      "pa_nmse_db": -315.789,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.328,
+      "aclr_worst_dbc": -29.277,
+      "pa_nmse_db": -20.113,
+      "raw_ber": 0.019965,
+      "bler": 0.30556,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.827,
+      "aclr_worst_dbc": -30.865,
+      "pa_nmse_db": -30.379,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 2.972,
+      "aclr_worst_dbc": -29.402,
+      "pa_nmse_db": -29.164,
+      "raw_ber": 0.000289,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.851,
+      "aclr_worst_dbc": -31.192,
+      "pa_nmse_db": -33.57,
+      "raw_ber": 0.000231,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.849,
+      "aclr_worst_dbc": -31.19,
+      "pa_nmse_db": -33.564,
+      "raw_ber": 0.000231,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 8,
+    "time_s": 16.55,
+    "uav_pos_m": [
+      18.069,
+      4.165,
+      18.915
+    ],
+    "robot_pos_m": [
+      13.586,
+      2.671,
+      1.1
+    ],
+    "slant_range_m": 18.431,
+    "channel_gain_db": -67.046,
+    "rx_thermal_snr_db": 32.752,
+    "pa_temp_c": 40.0,
+    "compression_drive_db": 0.05,
+    "iq_gain_db": 0.06,
+    "iq_phase_deg": 0.4,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.729,
+      "aclr_worst_dbc": -35.289,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.592,
+      "aclr_worst_dbc": -30.566,
+      "pa_nmse_db": -20.201,
+      "raw_ber": 0.022685,
+      "bler": 0.52778,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 2.892,
+      "aclr_worst_dbc": -32.914,
+      "pa_nmse_db": -30.993,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 3.02,
+      "aclr_worst_dbc": -31.725,
+      "pa_nmse_db": -29.939,
+      "raw_ber": 0.000405,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.914,
+      "aclr_worst_dbc": -33.451,
+      "pa_nmse_db": -34.46,
+      "raw_ber": 0.000231,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.913,
+      "aclr_worst_dbc": -33.45,
+      "pa_nmse_db": -34.455,
+      "raw_ber": 0.000231,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 9,
+    "time_s": 18.62,
+    "uav_pos_m": [
+      18.828,
+      4.01,
+      18.993
+    ],
+    "robot_pos_m": [
+      15.034,
+      2.544,
+      1.1
+    ],
+    "slant_range_m": 18.35,
+    "channel_gain_db": -68.48,
+    "rx_thermal_snr_db": 32.25,
+    "pa_temp_c": 45.33,
+    "compression_drive_db": 0.128,
+    "iq_gain_db": 0.118,
+    "iq_phase_deg": 0.8,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.849,
+      "aclr_worst_dbc": -33.971,
+      "pa_nmse_db": -315.78,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.746,
+      "aclr_worst_dbc": -29.995,
+      "pa_nmse_db": -20.054,
+      "raw_ber": 0.024363,
+      "bler": 0.52778,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 3.174,
+      "aclr_worst_dbc": -32.119,
+      "pa_nmse_db": -29.882,
+      "raw_ber": 0.000405,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 3.237,
+      "aclr_worst_dbc": -31.009,
+      "pa_nmse_db": -28.893,
+      "raw_ber": 0.000521,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.208,
+      "aclr_worst_dbc": -33.044,
+      "pa_nmse_db": -32.957,
+      "raw_ber": 0.000579,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.206,
+      "aclr_worst_dbc": -33.041,
+      "pa_nmse_db": -32.954,
+      "raw_ber": 0.000521,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 10,
+    "time_s": 20.69,
+    "uav_pos_m": [
+      19.586,
+      3.843,
+      19.06
+    ],
+    "robot_pos_m": [
+      16.483,
+      2.321,
+      1.1
+    ],
+    "slant_range_m": 18.29,
+    "channel_gain_db": -69.734,
+    "rx_thermal_snr_db": 31.811,
+    "pa_temp_c": 50.67,
+    "compression_drive_db": 0.206,
+    "iq_gain_db": 0.176,
+    "iq_phase_deg": 1.2,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 2.967,
+      "aclr_worst_dbc": -32.954,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000463,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 6.682,
+      "aclr_worst_dbc": -29.444,
+      "pa_nmse_db": -20.012,
+      "raw_ber": 0.022975,
+      "bler": 0.44444,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 3.544,
+      "aclr_worst_dbc": -31.695,
+      "pa_nmse_db": -29.586,
+      "raw_ber": 0.000868,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 3.504,
+      "aclr_worst_dbc": -30.473,
+      "pa_nmse_db": -28.825,
+      "raw_ber": 0.00081,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.565,
+      "aclr_worst_dbc": -32.547,
+      "pa_nmse_db": -31.939,
+      "raw_ber": 0.00081,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.562,
+      "aclr_worst_dbc": -32.546,
+      "pa_nmse_db": -31.941,
+      "raw_ber": 0.00081,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 11,
+    "time_s": 22.76,
+    "uav_pos_m": [
+      20.345,
+      3.666,
+      19.115
+    ],
+    "robot_pos_m": [
+      17.931,
+      2.013,
+      1.1
+    ],
+    "slant_range_m": 18.251,
+    "channel_gain_db": -71.023,
+    "rx_thermal_snr_db": 31.36,
+    "pa_temp_c": 56.0,
+    "compression_drive_db": 0.283,
+    "iq_gain_db": 0.233,
+    "iq_phase_deg": 1.6,
+    "controller_recalibrated": false,
+    "host_calibration_solve_us": 0.0,
+    "ideal_rf": {
+      "evm_pct": 3.243,
+      "aclr_worst_dbc": -32.931,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000984,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 7.51,
+      "aclr_worst_dbc": -28.846,
+      "pa_nmse_db": -19.733,
+      "raw_ber": 0.034433,
+      "bler": 0.88889,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 4.177,
+      "aclr_worst_dbc": -30.538,
+      "pa_nmse_db": -28.542,
+      "raw_ber": 0.003009,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 4.121,
+      "aclr_worst_dbc": -29.304,
+      "pa_nmse_db": -27.867,
+      "raw_ber": 0.003299,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 4.173,
+      "aclr_worst_dbc": -31.327,
+      "pa_nmse_db": -30.391,
+      "raw_ber": 0.003299,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 4.17,
+      "aclr_worst_dbc": -31.325,
+      "pa_nmse_db": -30.393,
+      "raw_ber": 0.003183,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 12,
+    "time_s": 24.83,
+    "uav_pos_m": [
+      21.103,
+      3.482,
+      19.156
+    ],
+    "robot_pos_m": [
+      19.379,
+      1.634,
+      1.1
+    ],
+    "slant_range_m": 18.232,
+    "channel_gain_db": -72.193,
+    "rx_thermal_snr_db": 30.95,
+    "pa_temp_c": 61.33,
+    "compression_drive_db": 0.361,
+    "iq_gain_db": 0.291,
+    "iq_phase_deg": 2.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 715661.9,
+    "ideal_rf": {
+      "evm_pct": 3.428,
+      "aclr_worst_dbc": -34.101,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.001563,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 7.963,
+      "aclr_worst_dbc": -29.407,
+      "pa_nmse_db": -19.591,
+      "raw_ber": 0.038137,
+      "bler": 0.94444,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 4.758,
+      "aclr_worst_dbc": -31.359,
+      "pa_nmse_db": -27.809,
+      "raw_ber": 0.006655,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 4.669,
+      "aclr_worst_dbc": -30.62,
+      "pa_nmse_db": -27.445,
+      "raw_ber": 0.006366,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.563,
+      "aclr_worst_dbc": -31.191,
+      "pa_nmse_db": -32.326,
+      "raw_ber": 0.001794,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.563,
+      "aclr_worst_dbc": -31.191,
+      "pa_nmse_db": -32.329,
+      "raw_ber": 0.001794,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 13,
+    "time_s": 26.9,
+    "uav_pos_m": [
+      21.862,
+      3.291,
+      19.184
+    ],
+    "robot_pos_m": [
+      20.828,
+      1.202,
+      1.1
+    ],
+    "slant_range_m": 18.234,
+    "channel_gain_db": -72.974,
+    "rx_thermal_snr_db": 30.677,
+    "pa_temp_c": 66.67,
+    "compression_drive_db": 0.439,
+    "iq_gain_db": 0.349,
+    "iq_phase_deg": 2.4,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 945088.1,
+    "ideal_rf": {
+      "evm_pct": 3.52,
+      "aclr_worst_dbc": -34.53,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.001215,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 8.574,
+      "aclr_worst_dbc": -30.159,
+      "pa_nmse_db": -19.413,
+      "raw_ber": 0.046181,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 5.311,
+      "aclr_worst_dbc": -32.775,
+      "pa_nmse_db": -27.229,
+      "raw_ber": 0.009375,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 5.186,
+      "aclr_worst_dbc": -31.726,
+      "pa_nmse_db": -27.017,
+      "raw_ber": 0.008565,
+      "bler": 0.02778,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.675,
+      "aclr_worst_dbc": -32.621,
+      "pa_nmse_db": -32.925,
+      "raw_ber": 0.001678,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.676,
+      "aclr_worst_dbc": -32.621,
+      "pa_nmse_db": -32.918,
+      "raw_ber": 0.001678,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 14,
+    "time_s": 28.97,
+    "uav_pos_m": [
+      22.621,
+      3.097,
+      19.198
+    ],
+    "robot_pos_m": [
+      22.276,
+      0.738,
+      1.1
+    ],
+    "slant_range_m": 18.255,
+    "channel_gain_db": -73.074,
+    "rx_thermal_snr_db": 30.642,
+    "pa_temp_c": 72.0,
+    "compression_drive_db": 0.517,
+    "iq_gain_db": 0.407,
+    "iq_phase_deg": 2.8,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 854480.1,
+    "ideal_rf": {
+      "evm_pct": 3.362,
+      "aclr_worst_dbc": -33.659,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000984,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.379,
+      "aclr_worst_dbc": -28.684,
+      "pa_nmse_db": -18.941,
+      "raw_ber": 0.055324,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 5.676,
+      "aclr_worst_dbc": -30.833,
+      "pa_nmse_db": -26.05,
+      "raw_ber": 0.0136,
+      "bler": 0.13889,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 5.531,
+      "aclr_worst_dbc": -29.9,
+      "pa_nmse_db": -25.889,
+      "raw_ber": 0.012037,
+      "bler": 0.08333,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.597,
+      "aclr_worst_dbc": -30.998,
+      "pa_nmse_db": -32.141,
+      "raw_ber": 0.001736,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.597,
+      "aclr_worst_dbc": -30.997,
+      "pa_nmse_db": -32.14,
+      "raw_ber": 0.001736,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 15,
+    "time_s": 31.03,
+    "uav_pos_m": [
+      23.379,
+      2.903,
+      19.198
+    ],
+    "robot_pos_m": [
+      23.724,
+      0.262,
+      1.1
+    ],
+    "slant_range_m": 18.293,
+    "channel_gain_db": -72.395,
+    "rx_thermal_snr_db": 30.879,
+    "pa_temp_c": 77.33,
+    "compression_drive_db": 0.594,
+    "iq_gain_db": 0.464,
+    "iq_phase_deg": 3.2,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 618002.7,
+    "ideal_rf": {
+      "evm_pct": 3.218,
+      "aclr_worst_dbc": -33.161,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000463,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.382,
+      "aclr_worst_dbc": -28.275,
+      "pa_nmse_db": -18.636,
+      "raw_ber": 0.057523,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.169,
+      "aclr_worst_dbc": -30.241,
+      "pa_nmse_db": -24.834,
+      "raw_ber": 0.01765,
+      "bler": 0.22222,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.026,
+      "aclr_worst_dbc": -28.99,
+      "pa_nmse_db": -24.564,
+      "raw_ber": 0.016551,
+      "bler": 0.22222,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.411,
+      "aclr_worst_dbc": -30.137,
+      "pa_nmse_db": -30.975,
+      "raw_ber": 0.0011,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.412,
+      "aclr_worst_dbc": -30.138,
+      "pa_nmse_db": -30.976,
+      "raw_ber": 0.0011,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 16,
+    "time_s": 33.1,
+    "uav_pos_m": [
+      24.138,
+      2.709,
+      19.184
+    ],
+    "robot_pos_m": [
+      25.172,
+      -0.202,
+      1.1
+    ],
+    "slant_range_m": 18.346,
+    "channel_gain_db": -71.25,
+    "rx_thermal_snr_db": 31.28,
+    "pa_temp_c": 82.67,
+    "compression_drive_db": 0.672,
+    "iq_gain_db": 0.522,
+    "iq_phase_deg": 3.6,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 558841.2,
+    "ideal_rf": {
+      "evm_pct": 2.967,
+      "aclr_worst_dbc": -33.12,
+      "pa_nmse_db": -315.76,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.467,
+      "aclr_worst_dbc": -28.414,
+      "pa_nmse_db": -18.697,
+      "raw_ber": 0.058391,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.379,
+      "aclr_worst_dbc": -30.393,
+      "pa_nmse_db": -24.526,
+      "raw_ber": 0.021296,
+      "bler": 0.41667,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.182,
+      "aclr_worst_dbc": -29.268,
+      "pa_nmse_db": -24.325,
+      "raw_ber": 0.018866,
+      "bler": 0.33333,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.148,
+      "aclr_worst_dbc": -30.702,
+      "pa_nmse_db": -31.983,
+      "raw_ber": 0.000289,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.148,
+      "aclr_worst_dbc": -30.7,
+      "pa_nmse_db": -31.983,
+      "raw_ber": 0.000289,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 17,
+    "time_s": 35.17,
+    "uav_pos_m": [
+      24.897,
+      2.518,
+      19.156
+    ],
+    "robot_pos_m": [
+      26.621,
+      -0.634,
+      1.1
+    ],
+    "slant_range_m": 18.41,
+    "channel_gain_db": -70.021,
+    "rx_thermal_snr_db": 31.71,
+    "pa_temp_c": 88.0,
+    "compression_drive_db": 0.75,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 1663887.9,
+    "ideal_rf": {
+      "evm_pct": 2.855,
+      "aclr_worst_dbc": -35.048,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 10.132,
+      "aclr_worst_dbc": -29.337,
+      "pa_nmse_db": -18.285,
+      "raw_ber": 0.065741,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 7.031,
+      "aclr_worst_dbc": -31.986,
+      "pa_nmse_db": -23.925,
+      "raw_ber": 0.027546,
+      "bler": 0.75,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.794,
+      "aclr_worst_dbc": -31.181,
+      "pa_nmse_db": -23.949,
+      "raw_ber": 0.025058,
+      "bler": 0.63889,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.124,
+      "aclr_worst_dbc": -32.041,
+      "pa_nmse_db": -31.823,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.124,
+      "aclr_worst_dbc": -32.041,
+      "pa_nmse_db": -31.818,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 18,
+    "time_s": 37.24,
+    "uav_pos_m": [
+      25.655,
+      2.334,
+      19.115
+    ],
+    "robot_pos_m": [
+      28.069,
+      -1.013,
+      1.1
+    ],
+    "slant_range_m": 18.481,
+    "channel_gain_db": -68.906,
+    "rx_thermal_snr_db": 32.101,
+    "pa_temp_c": 89.04,
+    "compression_drive_db": 0.763,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 799247.7,
+    "ideal_rf": {
+      "evm_pct": 2.628,
+      "aclr_worst_dbc": -35.644,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.651,
+      "aclr_worst_dbc": -29.608,
+      "pa_nmse_db": -18.416,
+      "raw_ber": 0.059259,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.715,
+      "aclr_worst_dbc": -32.341,
+      "pa_nmse_db": -23.908,
+      "raw_ber": 0.023438,
+      "bler": 0.61111,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.53,
+      "aclr_worst_dbc": -31.533,
+      "pa_nmse_db": -23.88,
+      "raw_ber": 0.02066,
+      "bler": 0.41667,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.929,
+      "aclr_worst_dbc": -31.258,
+      "pa_nmse_db": -30.575,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.93,
+      "aclr_worst_dbc": -31.258,
+      "pa_nmse_db": -30.578,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 19,
+    "time_s": 39.31,
+    "uav_pos_m": [
+      26.414,
+      2.157,
+      19.06
+    ],
+    "robot_pos_m": [
+      29.517,
+      -1.321,
+      1.1
+    ],
+    "slant_range_m": 18.555,
+    "channel_gain_db": -67.959,
+    "rx_thermal_snr_db": 32.432,
+    "pa_temp_c": 90.0,
+    "compression_drive_db": 0.775,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 523564.9,
+    "ideal_rf": {
+      "evm_pct": 2.588,
+      "aclr_worst_dbc": -34.97,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.583,
+      "aclr_worst_dbc": -29.561,
+      "pa_nmse_db": -18.467,
+      "raw_ber": 0.061979,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.739,
+      "aclr_worst_dbc": -32.225,
+      "pa_nmse_db": -23.981,
+      "raw_ber": 0.027604,
+      "bler": 0.77778,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.56,
+      "aclr_worst_dbc": -31.267,
+      "pa_nmse_db": -23.921,
+      "raw_ber": 0.025521,
+      "bler": 0.63889,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.853,
+      "aclr_worst_dbc": -32.006,
+      "pa_nmse_db": -31.955,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.855,
+      "aclr_worst_dbc": -32.007,
+      "pa_nmse_db": -31.955,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 20,
+    "time_s": 41.38,
+    "uav_pos_m": [
+      27.172,
+      1.99,
+      18.993
+    ],
+    "robot_pos_m": [
+      30.966,
+      -1.544,
+      1.1
+    ],
+    "slant_range_m": 18.629,
+    "channel_gain_db": -67.165,
+    "rx_thermal_snr_db": 32.71,
+    "pa_temp_c": 90.83,
+    "compression_drive_db": 0.785,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 784525.0,
+    "ideal_rf": {
+      "evm_pct": 2.446,
+      "aclr_worst_dbc": -36.368,
+      "pa_nmse_db": -315.745,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 10.545,
+      "aclr_worst_dbc": -29.644,
+      "pa_nmse_db": -18.107,
+      "raw_ber": 0.068287,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 7.142,
+      "aclr_worst_dbc": -32.236,
+      "pa_nmse_db": -23.331,
+      "raw_ber": 0.030266,
+      "bler": 0.77778,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.847,
+      "aclr_worst_dbc": -31.813,
+      "pa_nmse_db": -23.472,
+      "raw_ber": 0.025521,
+      "bler": 0.69444,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 3.988,
+      "aclr_worst_dbc": -30.407,
+      "pa_nmse_db": -26.713,
+      "raw_ber": 0.007812,
+      "bler": 0.08333,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 3.983,
+      "aclr_worst_dbc": -30.414,
+      "pa_nmse_db": -26.726,
+      "raw_ber": 0.007812,
+      "bler": 0.08333,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 21,
+    "time_s": 43.45,
+    "uav_pos_m": [
+      27.931,
+      1.835,
+      18.915
+    ],
+    "robot_pos_m": [
+      32.414,
+      -1.671,
+      1.1
+    ],
+    "slant_range_m": 18.701,
+    "channel_gain_db": -66.499,
+    "rx_thermal_snr_db": 32.943,
+    "pa_temp_c": 91.46,
+    "compression_drive_db": 0.793,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 624108.8,
+    "ideal_rf": {
+      "evm_pct": 2.644,
+      "aclr_worst_dbc": -33.088,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000174,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.302,
+      "aclr_worst_dbc": -28.73,
+      "pa_nmse_db": -18.581,
+      "raw_ber": 0.056019,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.747,
+      "aclr_worst_dbc": -30.611,
+      "pa_nmse_db": -23.761,
+      "raw_ber": 0.024595,
+      "bler": 0.72222,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.506,
+      "aclr_worst_dbc": -30.108,
+      "pa_nmse_db": -23.806,
+      "raw_ber": 0.021181,
+      "bler": 0.38889,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.901,
+      "aclr_worst_dbc": -30.114,
+      "pa_nmse_db": -30.786,
+      "raw_ber": 0.000231,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.902,
+      "aclr_worst_dbc": -30.115,
+      "pa_nmse_db": -30.785,
+      "raw_ber": 0.000231,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 22,
+    "time_s": 45.52,
+    "uav_pos_m": [
+      28.69,
+      1.693,
+      18.825
+    ],
+    "robot_pos_m": [
+      33.862,
+      -1.697,
+      1.1
+    ],
+    "slant_range_m": 18.773,
+    "channel_gain_db": -65.625,
+    "rx_thermal_snr_db": 33.249,
+    "pa_temp_c": 91.86,
+    "compression_drive_db": 0.798,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 1056829.7,
+    "ideal_rf": {
+      "evm_pct": 2.455,
+      "aclr_worst_dbc": -34.39,
+      "pa_nmse_db": -315.729,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.888,
+      "aclr_worst_dbc": -28.742,
+      "pa_nmse_db": -18.385,
+      "raw_ber": 0.063194,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 7.014,
+      "aclr_worst_dbc": -31.182,
+      "pa_nmse_db": -23.774,
+      "raw_ber": 0.026736,
+      "bler": 0.69444,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.727,
+      "aclr_worst_dbc": -29.84,
+      "pa_nmse_db": -23.732,
+      "raw_ber": 0.023322,
+      "bler": 0.58333,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.76,
+      "aclr_worst_dbc": -31.226,
+      "pa_nmse_db": -31.211,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.76,
+      "aclr_worst_dbc": -31.226,
+      "pa_nmse_db": -31.212,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 23,
+    "time_s": 47.59,
+    "uav_pos_m": [
+      29.448,
+      1.567,
+      18.726
+    ],
+    "robot_pos_m": [
+      35.31,
+      -1.62,
+      1.1
+    ],
+    "slant_range_m": 18.847,
+    "channel_gain_db": -65.054,
+    "rx_thermal_snr_db": 33.449,
+    "pa_temp_c": 92.0,
+    "compression_drive_db": 0.8,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 974079.5,
+    "ideal_rf": {
+      "evm_pct": 2.42,
+      "aclr_worst_dbc": -33.571,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.000116,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.754,
+      "aclr_worst_dbc": -28.456,
+      "pa_nmse_db": -18.362,
+      "raw_ber": 0.059201,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.629,
+      "aclr_worst_dbc": -30.335,
+      "pa_nmse_db": -23.723,
+      "raw_ber": 0.022801,
+      "bler": 0.55556,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.419,
+      "aclr_worst_dbc": -29.417,
+      "pa_nmse_db": -23.627,
+      "raw_ber": 0.020718,
+      "bler": 0.41667,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.793,
+      "aclr_worst_dbc": -30.591,
+      "pa_nmse_db": -30.662,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.792,
+      "aclr_worst_dbc": -30.592,
+      "pa_nmse_db": -30.659,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 24,
+    "time_s": 49.66,
+    "uav_pos_m": [
+      30.207,
+      1.458,
+      18.619
+    ],
+    "robot_pos_m": [
+      36.759,
+      -1.444,
+      1.1
+    ],
+    "slant_range_m": 18.927,
+    "channel_gain_db": -64.701,
+    "rx_thermal_snr_db": 33.572,
+    "pa_temp_c": 91.86,
+    "compression_drive_db": 0.798,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 654593.0,
+    "ideal_rf": {
+      "evm_pct": 2.43,
+      "aclr_worst_dbc": -33.63,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 10.159,
+      "aclr_worst_dbc": -29.262,
+      "pa_nmse_db": -18.261,
+      "raw_ber": 0.063079,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.747,
+      "aclr_worst_dbc": -31.734,
+      "pa_nmse_db": -23.585,
+      "raw_ber": 0.024074,
+      "bler": 0.61111,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.541,
+      "aclr_worst_dbc": -31.102,
+      "pa_nmse_db": -23.61,
+      "raw_ber": 0.021354,
+      "bler": 0.41667,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.931,
+      "aclr_worst_dbc": -31.078,
+      "pa_nmse_db": -29.4,
+      "raw_ber": 0.000347,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.931,
+      "aclr_worst_dbc": -31.078,
+      "pa_nmse_db": -29.394,
+      "raw_ber": 0.000347,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 25,
+    "time_s": 51.72,
+    "uav_pos_m": [
+      30.966,
+      1.366,
+      18.504
+    ],
+    "robot_pos_m": [
+      38.207,
+      -1.177,
+      1.1
+    ],
+    "slant_range_m": 19.021,
+    "channel_gain_db": -64.186,
+    "rx_thermal_snr_db": 33.753,
+    "pa_temp_c": 91.46,
+    "compression_drive_db": 0.793,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 878313.3,
+    "ideal_rf": {
+      "evm_pct": 2.378,
+      "aclr_worst_dbc": -35.232,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.778,
+      "aclr_worst_dbc": -29.145,
+      "pa_nmse_db": -18.424,
+      "raw_ber": 0.061921,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.835,
+      "aclr_worst_dbc": -31.909,
+      "pa_nmse_db": -23.912,
+      "raw_ber": 0.025231,
+      "bler": 0.66667,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.593,
+      "aclr_worst_dbc": -30.866,
+      "pa_nmse_db": -23.928,
+      "raw_ber": 0.022106,
+      "bler": 0.55556,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.647,
+      "aclr_worst_dbc": -31.634,
+      "pa_nmse_db": -31.759,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.646,
+      "aclr_worst_dbc": -31.631,
+      "pa_nmse_db": -31.754,
+      "raw_ber": 5.8e-05,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 26,
+    "time_s": 53.79,
+    "uav_pos_m": [
+      31.724,
+      1.294,
+      18.383
+    ],
+    "robot_pos_m": [
+      39.655,
+      -0.831,
+      1.1
+    ],
+    "slant_range_m": 19.134,
+    "channel_gain_db": -63.698,
+    "rx_thermal_snr_db": 33.924,
+    "pa_temp_c": 90.83,
+    "compression_drive_db": 0.785,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 791891.3,
+    "ideal_rf": {
+      "evm_pct": 2.318,
+      "aclr_worst_dbc": -33.132,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.695,
+      "aclr_worst_dbc": -27.944,
+      "pa_nmse_db": -18.401,
+      "raw_ber": 0.061169,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.54,
+      "aclr_worst_dbc": -29.474,
+      "pa_nmse_db": -23.686,
+      "raw_ber": 0.021586,
+      "bler": 0.47222,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.352,
+      "aclr_worst_dbc": -28.8,
+      "pa_nmse_db": -23.616,
+      "raw_ber": 0.019155,
+      "bler": 0.36111,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.629,
+      "aclr_worst_dbc": -29.529,
+      "pa_nmse_db": -30.368,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.629,
+      "aclr_worst_dbc": -29.527,
+      "pa_nmse_db": -30.365,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 27,
+    "time_s": 55.86,
+    "uav_pos_m": [
+      32.483,
+      1.242,
+      18.258
+    ],
+    "robot_pos_m": [
+      41.103,
+      -0.424,
+      1.1
+    ],
+    "slant_range_m": 19.274,
+    "channel_gain_db": -63.234,
+    "rx_thermal_snr_db": 34.086,
+    "pa_temp_c": 90.0,
+    "compression_drive_db": 0.775,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 652686.3,
+    "ideal_rf": {
+      "evm_pct": 2.233,
+      "aclr_worst_dbc": -35.53,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 10.005,
+      "aclr_worst_dbc": -29.273,
+      "pa_nmse_db": -18.355,
+      "raw_ber": 0.064005,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.753,
+      "aclr_worst_dbc": -32.092,
+      "pa_nmse_db": -23.819,
+      "raw_ber": 0.023553,
+      "bler": 0.47222,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.534,
+      "aclr_worst_dbc": -31.297,
+      "pa_nmse_db": -23.924,
+      "raw_ber": 0.021412,
+      "bler": 0.44444,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 4.042,
+      "aclr_worst_dbc": -29.954,
+      "pa_nmse_db": -26.377,
+      "raw_ber": 0.008507,
+      "bler": 0.08333,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 4.045,
+      "aclr_worst_dbc": -29.953,
+      "pa_nmse_db": -26.371,
+      "raw_ber": 0.008507,
+      "bler": 0.08333,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 28,
+    "time_s": 57.93,
+    "uav_pos_m": [
+      33.241,
+      1.211,
+      18.13
+    ],
+    "robot_pos_m": [
+      42.552,
+      0.027,
+      1.1
+    ],
+    "slant_range_m": 19.445,
+    "channel_gain_db": -62.797,
+    "rx_thermal_snr_db": 34.239,
+    "pa_temp_c": 89.04,
+    "compression_drive_db": 0.763,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 679170.4,
+    "ideal_rf": {
+      "evm_pct": 2.218,
+      "aclr_worst_dbc": -33.35,
+      "pa_nmse_db": -315.781,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 10.351,
+      "aclr_worst_dbc": -28.459,
+      "pa_nmse_db": -18.023,
+      "raw_ber": 0.067708,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 7.755,
+      "aclr_worst_dbc": -30.51,
+      "pa_nmse_db": -21.694,
+      "raw_ber": 0.034722,
+      "bler": 0.72222,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.998,
+      "aclr_worst_dbc": -29.594,
+      "pa_nmse_db": -22.655,
+      "raw_ber": 0.028125,
+      "bler": 0.58333,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 9.697,
+      "aclr_worst_dbc": -30.341,
+      "pa_nmse_db": -18.111,
+      "raw_ber": 0.024942,
+      "bler": 0.08333,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 10.594,
+      "aclr_worst_dbc": -30.342,
+      "pa_nmse_db": -17.251,
+      "raw_ber": 0.026215,
+      "bler": 0.08333,
+      "robot_safe_stop": false
+    }
+  },
+  {
+    "step": 29,
+    "time_s": 60.0,
+    "uav_pos_m": [
+      34.0,
+      1.2,
+      18.0
+    ],
+    "robot_pos_m": [
+      44.0,
+      0.5,
+      1.1
+    ],
+    "slant_range_m": 19.649,
+    "channel_gain_db": -62.392,
+    "rx_thermal_snr_db": 34.381,
+    "pa_temp_c": 88.0,
+    "compression_drive_db": 0.75,
+    "iq_gain_db": 0.58,
+    "iq_phase_deg": 4.0,
+    "controller_recalibrated": true,
+    "host_calibration_solve_us": 725813.5,
+    "ideal_rf": {
+      "evm_pct": 2.155,
+      "aclr_worst_dbc": -33.319,
+      "pa_nmse_db": -329.77,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "impaired_no_dpd": {
+      "evm_pct": 9.886,
+      "aclr_worst_dbc": -28.438,
+      "pa_nmse_db": -18.238,
+      "raw_ber": 0.063889,
+      "bler": 1.0,
+      "robot_safe_stop": true
+    },
+    "fixed_gmp_dpd": {
+      "evm_pct": 6.846,
+      "aclr_worst_dbc": -30.33,
+      "pa_nmse_db": -23.549,
+      "raw_ber": 0.028067,
+      "bler": 0.75,
+      "robot_safe_stop": true
+    },
+    "fixed_neural_dpd": {
+      "evm_pct": 6.583,
+      "aclr_worst_dbc": -29.685,
+      "pa_nmse_db": -23.573,
+      "raw_ber": 0.02419,
+      "bler": 0.58333,
+      "robot_safe_stop": true
+    },
+    "adaptive_dvr52_fp64": {
+      "evm_pct": 2.466,
+      "aclr_worst_dbc": -30.399,
+      "pa_nmse_db": -31.115,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    },
+    "adaptive_dvr52_fpga_q213": {
+      "evm_pct": 2.467,
+      "aclr_worst_dbc": -30.4,
+      "pa_nmse_db": -31.113,
+      "raw_ber": 0.0,
+      "bler": 0.0,
+      "robot_safe_stop": false
+    }
+  }
+]

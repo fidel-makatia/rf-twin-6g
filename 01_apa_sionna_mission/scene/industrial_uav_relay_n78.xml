@@ -1,0 +1,30 @@
+<scene version="2.1.0">
+    <bsdf type="itu-radio-material" id="mat-concrete">
+        <string name="type" value="concrete"/>
+        <float name="thickness" value="0.35"/>
+    </bsdf>
+    <bsdf type="itu-radio-material" id="mat-metal">
+        <string name="type" value="metal"/>
+        <float name="thickness" value="0.05"/>
+    </bsdf>
+    <shape type="ply" id="ground">
+        <string name="filename" value="meshes/ground.ply"/>
+        <ref id="mat-concrete" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="main_building">
+        <string name="filename" value="meshes/main_building.ply"/>
+        <ref id="mat-concrete" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="north_silo">
+        <string name="filename" value="meshes/north_silo.ply"/>
+        <ref id="mat-concrete" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="metal_rack_a">
+        <string name="filename" value="meshes/metal_rack_a.ply"/>
+        <ref id="mat-metal" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="metal_rack_b">
+        <string name="filename" value="meshes/metal_rack_b.ply"/>
+        <ref id="mat-metal" name="bsdf"/>
+    </shape>
+</scene>

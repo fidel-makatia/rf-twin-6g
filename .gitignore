@@ -1,0 +1,35 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# MATLAB / Simulink heavy caches & binary models (keep build_*.m, export/*.json, and hdlsrc/**/*.v!)
+*.slxc
+*.autosave
+02_simulink_rtl/slprj/
+02_simulink_rtl/*.slx
+02_simulink_rtl/hdlsrc/**/gm_*.slx
+02_simulink_rtl/hdlsrc/**/html/
+02_simulink_rtl/hdlsrc/**/_htmllib/
+02_simulink_rtl/hdlsrc/**/hcv
+02_simulink_rtl/hdlsrc/**/*.html
+02_simulink_rtl/hdlsrc/**/*.mat
+02_simulink_rtl/export/*.png
+
+# Vivado heavy binaries (keep *.tcl, rtl/*.v, tb/*.sv, constraints/*.xdc, and export/*.rpt/*.json/*.log/*.csv!)
+*.jou
+*.str
+.Xil/
+03_fpga_hil/vivado_prj/
+03_fpga_hil/xsim.dir/
+03_fpga_hil/export/*.bit
+03_fpga_hil/export/*.xsa
+
+# Blender temporary frame dumps (keep docs/video/*.mp4 & *.gif!)
+*.blend
+*.blend1
+05_blender_60s_film/frames/
+05_blender_60s_film/hud_frames/

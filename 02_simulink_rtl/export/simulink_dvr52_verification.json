@@ -1,0 +1,14 @@
+{
+  "simulink_model": "dvr52_iq_dpd_288dsp.slx",
+  "top_rtl_module": "DVR52_IQ_DPD_288DSP_DUT",
+  "generated_verilog_files": 3,
+  "pipeline_latency_cycles": 10,
+  "initiation_interval_clocks": 1,
+  "dvr_complex_taps": 52,
+  "algorithmic_16x16_multipliers": 288,
+  "total_samples_verified": 4096,
+  "total_int16_words_verified": 8192,
+  "bit_exact_mismatches_vs_python": 0,
+  "max_abs_lsb_diff": 0,
+  "simulink_output_crc32_hex": "0x9B480FAA"
+}

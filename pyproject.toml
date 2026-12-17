@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rftwin6g"
+version = "1.0.0"
+description = "Differentiable, Measurement-Calibrated RF Hardware Digital Twin & FPGA-Accelerated Self-Healing DPD Library (Compatible with NVIDIA Sionna)"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [
+  {name = "Fidel Makatia", email = "fidelmakatia@gmail.com"}
+]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.10",
+  "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4", "matplotlib>=3.7"]
+fpga = ["pyserial>=3.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
