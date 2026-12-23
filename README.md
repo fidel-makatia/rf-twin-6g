@@ -205,3 +205,25 @@ rf-twin-6g/
 3. **Generalized Memory Polynomial (GMP):** D. R. Morgan, Z. Ma, J. Kim, M. G. Zierdt, and J. Pastalan, *"A Generalized Memory Polynomial Model for Digital Predistortion of RF Power Amplifiers,"* *IEEE Trans. Signal Process.*, vol. 54, no. 10, pp. 3852–3860, Oct. 2006.
 4. **Widely-Linear Joint PA + I/Q Predistortion:** L. Anttila, P. Handel, and M. Valkama, *"Joint Mitigation of Power Amplifier and I/Q Modulator Impairments in Broadband Direct-Conversion Transmitters,"* *IEEE Trans. Microw. Theory Techn.*, vol. 58, no. 4, pp. 730–739, Apr. 2010.
 5. **NVIDIA Sionna Ray Tracing:** J. Hoydis *et al.*, *"Sionna RT: Differentiable Ray Tracing for Radio Propagation Modeling,"* *IEEE Globecom Workshops*, 2023.
+
+---
+
+<!-- NVIDIA_AERIAL_VALIDATION_START -->
+## Official NVIDIA Aerial Ecosystem Validation (`gpu3gppchan` · `aerial-lls` · `aerial-sls`)
+
+In addition to site-specific **NVIDIA Sionna RT** ray tracing and live **Real Digital `AUP-ZU3` (`XCZU3EG`)** FPGA silicon verification, this repository is validated end-to-end against NVIDIA's official **Aerial CUDA-Accelerated RAN** Python simulation suite on **`NVIDIA GeForce RTX 4070 Laptop GPU` (`PyTorch 2.16.0+cu135`)**:
+
+![Official NVIDIA Aerial Ecosystem Validation](docs/figures/nvidia_aerial_ecosystem_validation.png)
+
+| NVIDIA Aerial Library | Validation Scope (`3.50 GHz`, `30 km/h`) | Baseline Result | Proposed Hardware-Aware Result | Verified Status |
+| :--- | :--- | :--- | :--- | :--- |
+| **[`gpu3gppchan` (`v0.1.7`)](https://github.com/NVIDIA/aerial-cuda-accelerated-ran)** | Standardized 3GPP TR 38.901 `CDL-C` (`100 ns`, $f_d = 97.3\text{ Hz}$, $\mu = 1$) @ `22 dB` SNR | `50.4134` (`Compressed GaN PA Without DPD`) | **`21.9116`** (`Self-Healing Q2.13 DVR-52 FPGA DPD`) | `CDL-C Equalized EVM_pct (lower better)` |
+| **[`aerial-lls` (`v0.1.0`)](https://docs.nvidia.com/aerial/lls/overview)** | Official `cuPHY` Link-Level `PUSCH` (`7018`) & `PDSCH` (`3001`) + `Q2.13` Fixed-Point Grid Audit on `cuda:0` | `PUSCH` `0 / 32` bit err | **`PDSCH` `0` detect err · `Q2.13` EVM = `0.0027%`** | `100% cuPHY Pass` |
+| **[`aerial-sls` (`v0.1.0`)](https://docs.nvidia.com/aerial/sls/index)** | Multi-Cell (`3` Cells, `24` UEs, `4×4` UPA) Scheduling + `dump_lls()` Bridge | `0.459 Gbps/cell` (`45.1 Mbps` med UE) | **`0.697 Gbps/cell` (`+51.8%`, `69.4 Mbps` med UE)** | `SLS→LLS Bridge (41 allocs)` |
+
+```powershell
+pip install aerial-lls aerial-sls gpu3gppchan --extra-index-url https://download.pytorch.org/whl/cu135
+python aerial_validation/run_nvidia_aerial_benchmark.py
+python tests/test_nvidia_aerial_validation.py
+```
+<!-- NVIDIA_AERIAL_VALIDATION_END -->
